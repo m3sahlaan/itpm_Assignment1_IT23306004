@@ -1,0 +1,220 @@
+{
+  "positive": [
+    {
+      "id": "Pos_Fun_0001",
+      "input": "innaiku weather romba cold aa irukku",
+      "expected": "இன்னைக்கு weather ரொம்ப cold ஆ இருக்கு",
+      "notes": "Weather expression, mixed English"
+    },
+    {
+      "id": "Pos_Fun_0002",
+      "input": "avan nalaikku leave edukka poraan",
+      "expected": "அவன் நாளைக்கு leave எடுக்க போறான்",
+      "notes": "Future plan"
+    },
+    {
+      "id": "Pos_Fun_0003",
+      "input": "naan bus la office ku poren",
+      "expected": "நான் bus ல office கு போறேன்",
+      "notes": "Daily routine, mixed English"
+    },
+    {
+      "id": "Pos_Fun_0004",
+      "input": "unga number en phone la save panniten",
+      "expected": "உங்க number என் phone ல save பண்ணிட்டேன்",
+      "notes": "Past tense confirmation"
+    },
+    {
+      "id": "Pos_Fun_0005",
+      "input": "teacher innaiku test vaippanga",
+      "expected": "teacher இன்னைக்கு test வைப்பாங்க",
+      "notes": "Academic context"
+    },
+    {
+      "id": "Pos_Fun_0006",
+      "input": "indha movie romba bore aa irukku",
+      "expected": "இந்த movie ரொம்ப bore ஆ இருக்கு",
+      "notes": "Opinion statement"
+    },
+    {
+      "id": "Pos_Fun_0007",
+      "input": "unga laptop repair mudinjiducha?",
+      "expected": "உங்க laptop repair முடிஞ்சிடுச்சா?",
+      "notes": "Question, tech context"
+    },
+    {
+      "id": "Pos_Fun_0008",
+      "input": "naama ellarum sendhu photo edukkalaam",
+      "expected": "நாம எல்லாரும் சேர்ந்து photo எடுக்கலாம்",
+      "notes": "Suggestion"
+    },
+    {
+      "id": "Pos_Fun_0009",
+      "input": "amma samachcha sapadu semmaya irundhuchu",
+      "expected": "அம்மா சமைச்ச சாப்பாடு செம்மையா இருந்துச்சு",
+      "notes": "Praise, informal"
+    },
+    {
+      "id": "Pos_Fun_0010",
+      "input": "avan exam la fail aagitan",
+      "expected": "அவன் exam ல fail ஆகிட்டான்",
+      "notes": "Result announcement"
+    },
+    {
+      "id": "Pos_Fun_0011",
+      "input": "intha app romba useful aa irukku",
+      "expected": "இந்த app ரொம்ப useful ஆ இருக்கு",
+      "notes": "App usability"
+    },
+    {
+      "id": "Pos_Fun_0012",
+      "input": "naan unakku later call panren",
+      "expected": "நான் உனக்கு later call பண்ணறேன்",
+      "notes": "Future promise"
+    },
+    {
+      "id": "Pos_Fun_0013",
+      "input": "enga veetla function nadakkuthu",
+      "expected": "எங்க வீட்டுல function நடக்குது",
+      "notes": "Event description"
+    },
+    {
+      "id": "Pos_Fun_0014",
+      "input": "intha road la traffic adhigamaa irukku",
+      "expected": "இந்த road ல traffic அதிகமா இருக்கு",
+      "notes": "Traffic condition"
+    },
+    {
+      "id": "Pos_Fun_0015",
+      "input": "unga project innaiku submit pannuveengala?",
+      "expected": "உங்க project இன்னைக்கு submit பண்ணுவீங்களா?",
+      "notes": "Question, academic"
+    },
+    {
+      "id": "Pos_Fun_0016",
+      "input": "naan romba tired aa irukken",
+      "expected": "நான் ரொம்ப tired ஆ இருக்கேன்",
+      "notes": "Physical condition"
+    },
+    {
+      "id": "Pos_Fun_0017",
+      "input": "avan correct aa answer sonnaan",
+      "expected": "அவன் correct ஆ answer சொன்னான்",
+      "notes": "Verification"
+    },
+    {
+      "id": "Pos_Fun_0018",
+      "input": "meeting postpone pannalaam nu sonnaanga",
+      "expected": "meeting postpone பண்ணலாம் னு சொன்னாங்க",
+      "notes": "Indirect speech"
+    },
+    {
+      "id": "Pos_Fun_0019",
+      "input": "intha dress unakku suit aagum",
+      "expected": "இந்த dress உனக்கு suit ஆகும்",
+      "notes": "Suggestion"
+    },
+    {
+      "id": "Pos_Fun_0020",
+      "input": "naan innum decision edukala",
+      "expected": "நான் இன்னும் decision எடுக்கல",
+      "notes": "Negative statement"
+    },
+    {
+      "id": "Pos_Fun_0021",
+      "input": "unga friend romba friendly aa irukkaar",
+      "expected": "உங்க friend ரொம்ப friendly ஆ இருக்கார்",
+      "notes": "Character description"
+    },
+    {
+      "id": "Pos_Fun_0022",
+      "input": "naan bike la college ku varen",
+      "expected": "நான் bike ல college கு வரேன்",
+      "notes": "Transport context"
+    },
+    {
+      "id": "Pos_Fun_0023",
+      "input": "intha file delete pannidaatheenga",
+      "expected": "இந்த file delete பண்ணிடாதீங்க",
+      "notes": "Negative imperative"
+    },
+    {
+      "id": "Pos_Fun_0024",
+      "input": "unga result online la publish aayiduchu",
+      "expected": "உங்க result online ல publish ஆயிடுச்சு",
+      "notes": "Announcement"
+    }
+  ],
+
+  "negative": [
+    {
+      "id": "Neg_Fun_0000",
+      "input": "lol broooo",
+      "expected": "",
+      "notes": "Internet slang"
+    },
+    {
+      "id": "Neg_Fun_0002",
+      "input": "???!!!",
+      "expected": "",
+      "notes": "Only punctuation"
+    },
+    {
+      "id": "Neg_Fun_0003",
+      "input": "asdfghjkl",
+      "expected": "",
+      "notes": "Random keyboard input"
+    },
+    {
+      "id": "Neg_Fun_0004",
+      "input": "      \n",
+      "expected": "",
+      "notes": "Whitespace and newline only"
+    },
+    {
+      "id": "Neg_Fun_0005",
+      "input": "bonjour",
+      "expected": "",
+      "notes": "Foreign language"
+    },
+    {
+      "id": "Neg_Fun_0006",
+      "input": "000000000",
+      "expected": "",
+      "notes": "Repeated numbers"
+    },
+    {
+      "id": "Neg_Fun_0007",
+      "input": "@@test##",
+      "expected": "",
+      "notes": "Symbols mixed with text"
+    },
+    {
+      "id": "Neg_Fun_0008",
+      "input": "ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok",
+      "expected": "",
+      "notes": "Repetitive meaningless input"
+    },
+    {
+      "id": "Neg_Fun_0009",
+      "input": "a",
+      "expected": "",
+      "notes": "Too short input"
+    },
+    {
+      "id": "Neg_Fun_0010",
+      "input": "thisisaveryveryveryveryveryveryveryverylongwordwithoutbreaks",
+      "expected": "",
+      "notes": "Stress test – long token"
+    }
+  ],
+
+  "Possitive_UI": [
+    {
+      "id": "Pos_UI_0000",
+      "input": "submit button click pannina apram enna nadakkum",
+      "expected": "submit button click பண்ணினா அப்புறம் என்ன நடக்கும்",
+      "notes": "UI flow interaction question"
+    }
+  ]
+}

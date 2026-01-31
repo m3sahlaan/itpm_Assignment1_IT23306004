@@ -1,0 +1,15 @@
+{
+  "name": "playwright-thanglish-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.58.1",
+    "csv-writer": "^1.6.0"
+  }
+}
